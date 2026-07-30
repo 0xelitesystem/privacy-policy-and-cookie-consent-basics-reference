@@ -8,14 +8,18 @@ A privacy policy is a public document that tells people what personal data you c
 
 ## What is inside
 
-- `01-what-a-privacy-policy-covers.md` the sections a policy should include.
-- `02-cookie-categories.md` necessary, functional, analytics, and advertising cookies.
-- `03-consent-banners-done-right.md` honest consent without dark patterns.
-- `04-when-consent-is-required.md` which cookies need permission and when.
+- [01-what-a-privacy-policy-covers.md](01-what-a-privacy-policy-covers.md) the sections a policy should include.
+- [02-cookie-categories.md](02-cookie-categories.md) necessary, functional, analytics, and advertising cookies.
+- [03-consent-banners-done-right.md](03-consent-banners-done-right.md) honest consent without dark patterns.
+- [04-when-consent-is-required.md](04-when-consent-is-required.md) which cookies need permission and when.
 
 ## The stance
 
 This reference favors honest, plain consent over compliance theater. A banner that nudges people into "accept all" with a buried reject option is a dark pattern, and regulators increasingly treat it as invalid consent. The straightforward path, clear language and equal choices, is also the compliant one.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
